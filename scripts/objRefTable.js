@@ -1,0 +1,70 @@
+const C3 = self.C3;
+self.C3_GetObjectRefTable = function () {
+	return [
+		C3.Plugins.Button,
+		C3.Plugins.Sprite,
+		C3.Plugins.Touch,
+		C3.Behaviors.Platform,
+		C3.Plugins.Button.Cnds.OnClicked,
+		C3.Plugins.System.Acts.GoToLayout,
+		C3.Plugins.Touch.Cnds.IsTouchingObject,
+		C3.Plugins.Touch.Cnds.OnTouchStart,
+		C3.Behaviors.Platform.Acts.SetVectorY,
+		C3.Plugins.Sprite.Exps.Y,
+		C3.Plugins.Sprite.Cnds.OnCollision,
+		C3.Plugins.Sprite.Acts.Destroy,
+		C3.Plugins.System.Cnds.EveryTick,
+		C3.Plugins.Sprite.Acts.SetX,
+		C3.Plugins.Sprite.Exps.X,
+		C3.Plugins.System.Cnds.Every,
+		C3.Plugins.System.Acts.CreateObject,
+		C3.Plugins.System.Exps.random
+	];
+};
+self.C3_JsPropNameTable = [
+	{Botão: 0},
+	{BG1: 0},
+	{Play: 0},
+	{Toque: 0},
+	{Chao: 0},
+	{Tela: 0},
+	{Plataforma: 0},
+	{Mc: 0},
+	{Variável1: 0},
+	{Sprite: 0},
+	{Sprite2: 0},
+	{Sprite3: 0},
+	{LGCima: 0},
+	{LGBaixo: 0},
+	{BG2: 0},
+	{New_Piskel__1_removebgpreview: 0},
+	{Sprite4: 0},
+	{b4b6bfd8c246b8928ee8abcf6e: 0},
+	{ab44de71bff5486ab34eea4b136c: 0},
+	{Design_sem_nome__4_removebgpreview: 0},
+	{Design_sem_nome__5_removebgpreview: 0},
+	{Design_sem_nome__4_removebgpreview2: 0}
+];
+
+self.InstanceType = {
+	Botão: class extends self.IButtonInstance {},
+	BG1: class extends self.ISpriteInstance {},
+	Play: class extends self.ISpriteInstance {},
+	Toque: class extends self.IInstance {},
+	Chao: class extends self.ISpriteInstance {},
+	Tela: class extends self.ISpriteInstance {},
+	Mc: class extends self.ISpriteInstance {},
+	Sprite: class extends self.ISpriteInstance {},
+	Sprite2: class extends self.ISpriteInstance {},
+	Sprite3: class extends self.ISpriteInstance {},
+	LGCima: class extends self.ISpriteInstance {},
+	LGBaixo: class extends self.ISpriteInstance {},
+	BG2: class extends self.ISpriteInstance {},
+	New_Piskel__1_removebgpreview: class extends self.ISpriteInstance {},
+	Sprite4: class extends self.ISpriteInstance {},
+	b4b6bfd8c246b8928ee8abcf6e: class extends self.ISpriteInstance {},
+	ab44de71bff5486ab34eea4b136c: class extends self.ISpriteInstance {},
+	Design_sem_nome__4_removebgpreview: class extends self.ISpriteInstance {},
+	Design_sem_nome__5_removebgpreview: class extends self.ISpriteInstance {},
+	Design_sem_nome__4_removebgpreview2: class extends self.ISpriteInstance {}
+}
